@@ -4,7 +4,7 @@
 
 ### 📚 SOP 目錄 (Table of Contents)
 * [1. 幼兒爬桌子處置 SOP](#sop1)
-* [2. 幼兒咬人處理 SOP](#sop2)
+* [2. 幼兒咬人行爲輔導 SOP](#sop2)
 
 
 ---
@@ -32,7 +32,7 @@ graph TD
 ```
 ---
 
-## 2. 幼兒咬人處理 SOP <a id="sop2"></a>
+## 2. 幼兒咬人行爲輔導 SOP <a id="sop2"></a>
 
 ```mermaid
 graph TD
