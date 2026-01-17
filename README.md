@@ -32,7 +32,7 @@ graph TD
 ```
 ---
 
-## 2.幼兒咬人行爲輔導 SOP
+## 2. 幼兒咬人行爲輔導 SOP
 
 ```mermaid
 graph TD
